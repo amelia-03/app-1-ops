@@ -6,10 +6,5 @@ pipeline {
                 git url: 'https://github.com/PeterPorzuczek/TimeRiddle.git', branch: 'master'
             }
         }
-        stage('clean up') {
-            steps {
-                cleanWS()
-            }
-        }
     }
 }
